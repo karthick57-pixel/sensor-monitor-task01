@@ -1,0 +1,1 @@
+accepted=24 rejected=0 alarms=13

@@ -1,0 +1,12 @@
+SYNTHETIC DATA. Python 3.12.3
+T01 PASS | Normal input | expected: accepted=1 rejected=0 alarms=0 | observed: accepted=1 rejected=0 alarms=0
+T02 PASS | Missing or empty input | expected: accepted=0 rejected=1 alarms=0 E_MISSING:value | observed: accepted=0 rejected=1 alarms=0 E_MISSING:value
+T03 PASS | Constraint violation | expected: accepted=0 rejected=1 alarms=0 E_RANGE:value | observed: accepted=0 rejected=1 alarms=0 E_RANGE:value
+T04 PASS | Empty dataset | expected: E_EMPTY:input | observed: E_EMPTY:input
+T05 PASS | Value equals threshold | expected: accepted=1 rejected=0 alarms=0 | observed: accepted=1 rejected=0 alarms=0
+T06 PASS | Value above threshold | expected: accepted=1 rejected=0 alarms=1 | observed: accepted=1 rejected=0 alarms=1
+T07 PASS | Unknown sensor | expected: accepted=0 rejected=1 alarms=0 E_ENUM:sensor | observed: accepted=0 rejected=1 alarms=0 E_ENUM:sensor
+T08 PASS | Non-finite value | expected: accepted=0 rejected=1 alarms=0 E_TYPE:value | observed: accepted=0 rejected=1 alarms=0 E_TYPE:value
+T09 PASS | Duplicate sample_id | expected: accepted=1 rejected=1 alarms=0 E_DUPLICATE:sample_id | observed: accepted=1 rejected=1 alarms=0 E_DUPLICATE:sample_id
+T10 PASS | CSV and JSON inputs agree | expected: identical | observed: identical
+10/10 passed

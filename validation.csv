@@ -1,0 +1,11 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,accepted=1 rejected=0 alarms=0,accepted=1 rejected=0 alarms=0,PASS,evidence/test_log.txt line T01
+T02,Missing or empty input,accepted=0 rejected=1 alarms=0 E_MISSING:value,accepted=0 rejected=1 alarms=0 E_MISSING:value,PASS,evidence/test_log.txt line T02
+T03,Constraint violation,accepted=0 rejected=1 alarms=0 E_RANGE:value,accepted=0 rejected=1 alarms=0 E_RANGE:value,PASS,evidence/test_log.txt line T03
+T04,Empty dataset,E_EMPTY:input,E_EMPTY:input,PASS,evidence/test_log.txt line T04
+T05,Value equals threshold,accepted=1 rejected=0 alarms=0,accepted=1 rejected=0 alarms=0,PASS,evidence/test_log.txt line T05
+T06,Value above threshold,accepted=1 rejected=0 alarms=1,accepted=1 rejected=0 alarms=1,PASS,evidence/test_log.txt line T06
+T07,Unknown sensor,accepted=0 rejected=1 alarms=0 E_ENUM:sensor,accepted=0 rejected=1 alarms=0 E_ENUM:sensor,PASS,evidence/test_log.txt line T07
+T08,Non-finite value,accepted=0 rejected=1 alarms=0 E_TYPE:value,accepted=0 rejected=1 alarms=0 E_TYPE:value,PASS,evidence/test_log.txt line T08
+T09,Duplicate sample_id,accepted=1 rejected=1 alarms=0 E_DUPLICATE:sample_id,accepted=1 rejected=1 alarms=0 E_DUPLICATE:sample_id,PASS,evidence/test_log.txt line T09
+T10,CSV and JSON inputs agree,identical,identical,PASS,evidence/test_log.txt line T10
